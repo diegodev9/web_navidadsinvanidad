@@ -151,7 +151,7 @@ img {
 }
 
 .site-nav .navbar-nav {
-  gap: 0 1.75rem;
+  gap: 0 1.35rem;
 }
 
 .site-nav .navbar-toggler {
@@ -767,6 +767,83 @@ img {
   font-size: 0.75em;
 }
 
+/* News page */
+.news-page {
+  padding-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.news-group + .news-group {
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+}
+
+.news-group h2 {
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(23, 20, 15, 0.16);
+  font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem);
+}
+
+.news-list {
+  border-bottom: 1px solid rgba(23, 20, 15, 0.16);
+}
+
+.news-item {
+  display: grid;
+  grid-template-columns: 11rem 1fr;
+  gap: 1.5rem;
+  padding: 1.35rem 0;
+  border-top: 1px solid rgba(23, 20, 15, 0.12);
+}
+
+.news-item:first-child {
+  border-top: 0;
+}
+
+.news-item__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding-top: 0.2rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.3;
+}
+
+.news-item__outlet {
+  color: var(--berry);
+  font-size: 0.78rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.news-item h3 {
+  margin: 0;
+  font-size: clamp(1.15rem, 1rem + 0.6vw, 1.55rem);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.news-item h3 a {
+  text-decoration: none;
+}
+
+.news-item h3 a:hover {
+  color: var(--berry);
+  text-decoration: underline;
+}
+
+.news-item__external {
+  margin-left: 0.3rem;
+  color: var(--ink-soft);
+  font-size: 0.65em;
+  vertical-align: 0.1em;
+}
+
+.news-note {
+  margin-top: clamp(2rem, 4vw, 3rem);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
 /* Footer */
 .site-footer {
   padding-block: clamp(3.5rem, 7vw, 5.5rem);
@@ -999,6 +1076,24 @@ img {
 
   .donations-table td:last-child {
     white-space: normal;
+  }
+
+  .news-item {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+
+  .news-item__meta {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    padding-top: 0;
+  }
+
+  .news-item__outlet::after {
+    content: "·";
+    margin-left: 0.35rem;
+    color: var(--ink-soft);
   }
 }
 
