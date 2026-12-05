@@ -1,28 +1,382 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Navidad sin Vanidad</title>
-<style>
-  html, body {
-    height: 100%;
-    margin: 0;
-  }
-  body {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #000;
-  }
-  img {
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
-  }
-</style>
-</head>
-<body>
-  <img src="navidad_sin_vanidad.jpg" alt="Navidad sin Vanidad">
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Navidad sin Vanidad — Parroquia María Madre, Neuquén</title>
+    <meta
+      name="description"
+      content="Navidad sin Vanidad: una mesa abierta en Nochebuena frente a la Catedral de Neuquén. Cena, duchas, ropa, juguetes y música para quienes más lo necesitan. Organizan la Diócesis de Neuquén, Argentina Humana, organizaciones sociales y la Parroquia María Madre."
+    />
+    <meta name="theme-color" content="#1d3a2a" />
+    <link rel="canonical" href="https://navidadsinvanidad.mariamadreneuquen.com.ar/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://navidadsinvanidad.mariamadreneuquen.com.ar/" />
+    <meta property="og:title" content="Navidad sin Vanidad — Parroquia María Madre, Neuquén" />
+    <meta
+      property="og:description"
+      content="Una mesa abierta en Nochebuena frente a la Catedral de Neuquén. Compartir antes que brillar."
+    />
+    <meta
+      property="og:image"
+      content="https://navidadsinvanidad.mariamadreneuquen.com.ar/assets/images/navidad_sin_vanidad.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="/assets/images/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/assets/images/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="navidadsinvanidad" />
+    <link rel="manifest" href="/assets/images/favicon/site.webmanifest" />
+    <script>
+      document.documentElement.classList.add('js')
+    </script>
+
+    <link
+      rel="preload"
+      href="assets/fonts/eb-garamond-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css" />
+    <link rel="stylesheet" href="vendor/aos/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-nav">
+      <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+        <a class="navbar-brand" href="#" data-aos="fade-down">
+          <img src="assets/images/navidadsinvanidad.png" width="512" height="630" alt="" class="brand-logo" />
+          <span>Navidad sin Vanidad</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#campana" data-aos="fade-down" data-aos-delay="70">La campaña</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#noche" data-aos="fade-down" data-aos-delay="110">La noche</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#donar" data-aos="fade-down" data-aos-delay="150">Cómo ayudar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="donaciones.html" data-aos="fade-down" data-aos-delay="190">Donaciones</a>
+            </li>
+            <li class="nav-item d-none">
+              <a
+                class="nav-link"
+                href="https://app.navidadsinvanidad.mariamadreneuquen.com.ar"
+                target="_blank"
+                rel="noopener"
+                data-aos="fade-down"
+                data-aos-delay="230"
+              >
+                Fotos
+                <i class="fa-solid fa-arrow-up-right-from-square nav-link__external" aria-hidden="true"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto" data-aos="fade-down" data-aos-delay="270">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" aria-labelledby="titulo">
+        <div class="hero__text">
+          <p class="hero__eyebrow" data-aos="fade-up">24 de diciembre · Frente a la Catedral de Neuquén</p>
+          <h1 id="titulo" data-aos="fade-up">Navidad<br />sin Vanidad</h1>
+          <p class="hero__lead" data-aos="fade-up" data-aos-delay="100">
+            Una mesa abierta para quienes pasan la Nochebuena solos, en la calle o lejos de casa. Compartir antes que
+            brillar.
+          </p>
+          <div class="hero__actions" data-aos="fade-up" data-aos-delay="180">
+            <button class="btn-share" id="share-poster" type="button">
+              <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+              <span class="share-label" aria-live="polite">Compartir el cartel</span>
+            </button>
+            <a class="btn-quiet" href="#donar">
+              Cómo ayudar
+              <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero__object" id="cartel" data-aos="zoom-in" data-aos-delay="150">
+          <img
+            src="assets/images/navidad_sin_vanidad.jpg"
+            width="2240"
+            height="1851"
+            alt="Cartel de la campaña Navidad sin Vanidad: letras caligráficas sobre fondo crema, rodeadas de ramas de pino, acebo y bayas rojas."
+            fetchpriority="high"
+            class="poster"
+          />
+        </figure>
+      </section>
+
+      <section class="campaign" id="campana" aria-labelledby="campana-titulo">
+        <div class="shell">
+          <div class="row g-4 g-lg-5 align-items-start">
+            <div class="col-md-6 col-lg-6">
+              <h2 id="campana-titulo" data-aos="fade-up">Compartir<br />antes que brillar.</h2>
+            </div>
+            <div class="col-md-6 col-lg-5 offset-lg-1 campaign__copy">
+              <p class="campaign__lead" data-aos="fade-up" data-aos-delay="100">
+                Navidad sin Vanidad nació en 2024 en Neuquén. La Diócesis de Neuquén, Argentina Humana, organizaciones
+                sociales y la Parroquia María Madre se unieron para que nadie pase la Nochebuena sin una mesa.
+              </p>
+              <p data-aos="fade-up" data-aos-delay="180">
+                En 2025 la segunda edición volvió a copar la Avenida Argentina: cena, duchas, peluquería, ropa, juguetes
+                y música para cientos de personas. Sin luces que deslumbren. Con presencia que abraza.
+              </p>
+            </div>
+          </div>
+
+          <div class="facts" data-aos="fade-up">
+            <div class="fact">
+              <strong>2.ª</strong>
+              <span>edición, 2025</span>
+            </div>
+            <div class="fact">
+              <strong>+200</strong>
+              <span>personas en 2024</span>
+            </div>
+            <div class="fact">
+              <strong>+200</strong>
+              <span>voluntarios en 2025</span>
+            </div>
+            <div class="fact">
+              <strong>24/12</strong>
+              <span>Nochebuena, desde la noche</span>
+            </div>
+          </div>
+
+          <blockquote class="quote" data-aos="fade-up">
+            <p>
+              «Si invertís la N y la V, Navidad se convierte en Vanidad. Navidad no es lo que comemos, sino con quién
+              nos encontramos».
+            </p>
+            <cite>Padre Diego María Canale</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section section--rule" id="noche" aria-labelledby="noche-titulo">
+        <div class="shell">
+          <div class="row g-4 g-lg-5 align-items-end">
+            <div class="col-lg-7">
+              <h2 id="noche-titulo" data-aos="fade-up">Una Navidad distinta,<br />frente a la Catedral.</h2>
+            </div>
+            <div class="col-lg-5">
+              <p class="section__lead" data-aos="fade-up" data-aos-delay="100">
+                El 24 de diciembre, desde la noche, la mesa se arma en la Avenida Argentina, frente a la Catedral María
+                Auxiliadora. La cena es gratuita y abierta: para quien vive en la calle, para quien está solo, para
+                quien no tiene familia cerca y para quien quiere una Navidad diferente.
+              </p>
+            </div>
+          </div>
+
+          <ul class="night-grid" data-aos="fade-up">
+            <li>
+              <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+              <h3>Cena navideña</h3>
+              <p>Un plato caliente y una mesa compartida para empezar la Nochebuena juntos.</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-shower" aria-hidden="true"></i>
+              <h3>Duchas móviles</h3>
+              <p>Agua caliente y un momento de dignidad antes de sentarse a la mesa.</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+              <h3>Peluquería</h3>
+              <p>Cortes de pelo gratuitos, hechos por voluntarios de la comunidad.</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-shirt" aria-hidden="true"></i>
+              <h3>Ropa y abrigo</h3>
+              <p>Prendas para elegir y llevar, pensadas para la noche y para el invierno.</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-gift" aria-hidden="true"></i>
+              <h3>Juguetes</h3>
+              <p>Regalos para que las infancias también tengan su Navidad.</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-hands-bubbles" aria-hidden="true"></i>
+              <h3>Kits de higiene</h3>
+              <p>Elementos de cuidado personal para quienes más lo necesitan.</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-music" aria-hidden="true"></i>
+              <h3>Juegos y música</h3>
+              <p>Música en vivo y juegos para compartir la espera y la celebración.</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-child-reaching" aria-hidden="true"></i>
+              <h3>Actividades para niños</h3>
+              <p>Un espacio para jugar y crear mientras las familias comparten la mesa.</p>
+            </li>
+          </ul>
+
+          <p class="callout" data-aos="fade-up">
+            <strong>24 de diciembre, desde la noche.</strong>
+            Avenida Argentina, frente a la Catedral María Auxiliadora, Neuquén capital.
+          </p>
+        </div>
+      </section>
+
+      <section class="section help" id="donar" aria-labelledby="donar-titulo">
+        <div class="shell">
+          <div class="row g-4 g-lg-5">
+            <div class="col-lg-5">
+              <h2 id="donar-titulo" data-aos="fade-up">¿Nos ayudás<br />a compartir?</h2>
+              <p class="help__lead" data-aos="fade-up" data-aos-delay="100">
+                La campaña se sostiene con donaciones y con manos voluntarias. Todo lo que se recibe vuelve a la mesa.
+              </p>
+              <p class="help__note" data-aos="fade-up" data-aos-delay="160">
+                La convocatoria de voluntarios de 2025 superó los 200 inscriptos. Escribinos por redes o acercate a la
+                parroquia para sumarte a la próxima edición.
+              </p>
+            </div>
+
+            <div class="col-lg-6 offset-lg-1">
+              <div class="donate-box" data-aos="fade-up" data-aos-delay="120">
+                <h3>Donación en dinero</h3>
+                <p>Transferí al alias:</p>
+                <p class="alias">nochedelacaridad.nqn</p>
+                <p class="donate-box__meta">Titular: Juan Espinoza · Naranja X</p>
+                <p class="donate-box__meta">
+                  Enviá el comprobante por WhatsApp al
+                  <a href="https://wa.me/5492996730277">299 673 0277</a>.
+                </p>
+              </div>
+
+              <div class="donate-goods" data-aos="fade-up" data-aos-delay="180">
+                <h3>Donaciones en especie</h3>
+                <p>Se reciben:</p>
+                <ul>
+                  <li>Mesa dulce</li>
+                  <li>Bebidas sin alcohol</li>
+                  <li>Ropa</li>
+                  <li>Artículos de higiene</li>
+                  <li>Toallas</li>
+                  <li>Juguetes</li>
+                </ul>
+                <p>
+                  <strong>Punto de entrega:</strong> Parroquia María Madre, Los Pensamientos y El Ceibo, Barrio Alta
+                  Barda, Neuquén.
+                </p>
+                <p><strong>Horarios:</strong> lunes a viernes, de 8 a 12 y de 17 a 20.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--rule" id="contacto" aria-labelledby="contacto-titulo">
+        <div class="shell">
+          <div class="row g-4 g-lg-5 align-items-end">
+            <div class="col-lg-6">
+              <h2 id="contacto-titulo" data-aos="fade-up">Estamos cerca.</h2>
+            </div>
+            <div class="col-lg-6">
+              <p class="section__lead" data-aos="fade-up" data-aos-delay="100">
+                La Parroquia María Madre acompaña la campaña durante todo el año. Podés acercarte, escribirnos por redes
+                o sumarte a las actividades de la comunidad.
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-grid">
+            <div data-aos="fade-up">
+              <h3>Dirección</h3>
+              <p>Los Pensamientos y El Ceibo<br />Barrio Alta Barda, Neuquén</p>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="90">
+              <h3>Horarios de misa</h3>
+              <p>
+                Lunes a viernes: 20:00 y 21:00<br />
+                Sábados: 19:00 a 20:00<br />
+                Domingos: 11:00 a 12:00
+              </p>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="180">
+              <h3>Redes</h3>
+              <p>Seguí las novedades y las convocatorias de cada año.</p>
+              <ul class="socials">
+                <li>
+                  <a
+                    href="https://www.instagram.com/mariamadre.delaiglesia"
+                    aria-label="Instagram de la Parroquia María Madre"
+                  >
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-brand">
+          <h2 class="footer-brand__title">
+            <img src="assets/images/navidadsinvanidad.png" width="512" height="630" alt="" class="footer-brand__logo" />
+            Navidad sin Vanidad NQN
+          </h2>
+          <p class="footer-brand__text">
+            Parroquia María Madre, Neuquén. Compartir antes que brillar: una mesa abierta frente a la Catedral en
+            Nochebuena.
+          </p>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/mariamadre.delaiglesia"
+              aria-label="Instagram de la Parroquia María Madre"
+            >
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <hr class="footer-rule" />
+
+        <div class="footer-bottom">
+          <p>
+            Realizado por
+            <a href="https://www.dev9.com.ar/" target="_blank" rel="noopener">dev<span>9</span></a>
+            y la comunidad de Navidad sin Vanidad Neuquén
+          </p>
+          <p class="footer-quote">
+            <i class="fa-solid fa-cross" aria-hidden="true"></i>
+            "Ama a tu prójimo como a ti mismo" - Mateo 22:39
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
 </html>

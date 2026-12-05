@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Donaciones — Navidad sin Vanidad</title>
+    <meta
+      name="description"
+      content="Estado de las donaciones de Navidad sin Vanidad: qué se necesita, qué está confirmado y qué falta para la cena de Nochebuena frente a la Catedral de Neuquén."
+    />
+    <meta name="theme-color" content="#1d3a2a" />
+    <link rel="icon" type="image/png" href="/assets/images/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/assets/images/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="navidadsinvanidad" />
+    <link rel="manifest" href="/assets/images/favicon/site.webmanifest" />
+    <script>
+      document.documentElement.classList.add('js')
+    </script>
+
+    <link
+      rel="preload"
+      href="assets/fonts/eb-garamond-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css" />
+    <link rel="stylesheet" href="vendor/aos/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-nav">
+      <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+        <a class="navbar-brand" href="index.html" data-aos="fade-down">
+          <img src="assets/images/navidadsinvanidad.png" width="512" height="630" alt="" class="brand-logo" />
+          <span>Navidad sin Vanidad</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#campana" data-aos="fade-down" data-aos-delay="70">La campaña</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#noche" data-aos="fade-down" data-aos-delay="110">La noche</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#donar" data-aos="fade-down" data-aos-delay="150">Cómo ayudar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="donaciones.html" aria-current="page" data-aos="fade-down" data-aos-delay="190"
+                >Donaciones</a
+              >
+            </li>
+            <li class="nav-item d-none">
+              <a
+                class="nav-link"
+                href="https://app.navidadsinvanidad.mariamadreneuquen.com.ar"
+                target="_blank"
+                rel="noopener"
+                data-aos="fade-down"
+                data-aos-delay="230"
+              >
+                Fotos
+                <i class="fa-solid fa-arrow-up-right-from-square nav-link__external" aria-hidden="true"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#contacto" data-aos="fade-down" data-aos-delay="270">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="page-head" aria-labelledby="donaciones-titulo">
+        <div class="shell">
+          <p class="hero__eyebrow" data-aos="fade-up">Campaña de Nochebuena</p>
+          <h1 id="donaciones-titulo" data-aos="fade-up">Donaciones</h1>
+          <p class="section__lead" data-aos="fade-up" data-aos-delay="100">
+            Así vamos. Lo que ya está confirmado y lo que todavía falta para la mesa frente a la Catedral. La planilla
+            se actualiza de forma dinámica.
+          </p>
+
+          <div class="donations-summary" data-aos="fade-up">
+            <div class="donation-stat">
+              <strong id="stat-done">—</strong>
+              <span>completadas</span>
+            </div>
+            <div class="donation-stat">
+              <strong id="stat-pending">—</strong>
+              <span>pendientes</span>
+            </div>
+            <div class="donation-stat">
+              <strong id="stat-total">—</strong>
+              <span>donaciones</span>
+            </div>
+            <div class="donation-progress-wrap">
+              <div
+                class="donation-progress"
+                id="donations-progress"
+                role="progressbar"
+                aria-label="Progreso de donaciones"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+              >
+                <span id="donations-bar"></span>
+              </div>
+              <p><strong id="stat-percent">—</strong> del total</p>
+            </div>
+          </div>
+
+          <p class="donations-status" id="donations-status" role="status">Cargando planilla…</p>
+          <p class="donations-source" id="donations-source" hidden>
+            Datos en vivo desde Google Sheets · Actualizado el
+            <span id="donations-updated"></span>
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--rule donations-list" aria-label="Listado de donaciones">
+        <div class="shell" id="donations-root"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-brand">
+          <h2 class="footer-brand__title">
+            <img src="assets/images/navidadsinvanidad.png" width="512" height="630" alt="" class="footer-brand__logo" />
+            Navidad sin Vanidad NQN
+          </h2>
+          <p class="footer-brand__text">
+            Parroquia María Madre, Neuquén. Compartir antes que brillar: una mesa abierta frente a la Catedral en
+            Nochebuena.
+          </p>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/mariamadre.delaiglesia"
+              aria-label="Instagram de la Parroquia María Madre"
+            >
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <hr class="footer-rule" />
+
+        <div class="footer-bottom">
+          <p>
+            Realizado por
+            <a href="https://www.dev9.com.ar/" target="_blank" rel="noopener">dev<span>9</span></a>
+            y la comunidad de Navidad sin Vanidad Neuquén
+          </p>
+          <p class="footer-quote">
+            <i class="fa-solid fa-cross" aria-hidden="true"></i>
+            "Ama a tu prójimo como a ti mismo" - Mateo 22:39
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/donations.js"></script>
+  </body>
+</html>
