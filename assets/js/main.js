@@ -68,6 +68,10 @@
   }
 
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var heroCarousel = document.getElementById('heroCarousel');
+  if (heroCarousel && reduceMotion.matches) {
+    heroCarousel.removeAttribute('data-bs-ride');
+  }
   if (window.AOS && !reduceMotion.matches) {
     AOS.init({
       duration: 700,
