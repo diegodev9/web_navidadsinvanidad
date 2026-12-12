@@ -149,7 +149,12 @@
 
       var count = document.createElement('p');
       count.className = 'donation-group__count';
-      count.textContent = sectionDone + ' de ' + section.items.length + ' completadas';
+      count.textContent =
+        sectionDone +
+        ' de ' +
+        section.items.length +
+        ' ' +
+        (sectionDone === 1 ? 'completada' : 'completadas');
 
       heading.appendChild(title);
       heading.appendChild(count);
@@ -186,6 +191,9 @@
         var confirmed = document.createElement('td');
         confirmed.dataset.label = 'Confirmada';
         confirmed.textContent = item.confirmed || '—';
+        if (!item.confirmed) {
+          confirmed.className = 'is-empty';
+        }
 
         var state = document.createElement('td');
         state.dataset.label = 'Estado';
@@ -227,6 +235,10 @@
     var progress = document.getElementById('donations-progress');
     if (progress) {
       progress.setAttribute('aria-valuenow', String(percent));
+      progress.setAttribute(
+        'aria-valuetext',
+        done + ' de ' + total + ' donaciones completadas (' + percent + '%)'
+      );
     }
 
     if (status) {

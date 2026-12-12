@@ -50,9 +50,6 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon/apple-touch-icon.png" />
     <meta name="apple-mobile-web-app-title" content="navidadsinvanidad" />
     <link rel="manifest" href="/assets/images/favicon/site.webmanifest" />
-    <script>
-      document.documentElement.classList.add('js')
-    </script>
 
     <link
       rel="preload"
@@ -63,7 +60,6 @@
     />
     <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css" />
-    <link rel="stylesheet" href="vendor/aos/aos.css" />
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
   <body>
@@ -71,7 +67,7 @@
 
     <header class="site-nav">
       <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
-        <a class="navbar-brand" href="#" data-aos="fade-down">
+        <a class="navbar-brand" href="#">
           <img src="assets/images/navidadsinvanidad.png" width="512" height="630" alt="" class="brand-logo" />
           <span>Navidad sin Vanidad</span>
         </a>
@@ -89,19 +85,19 @@
         <div class="collapse navbar-collapse" id="menuPrincipal">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item">
-              <a class="nav-link" href="#campana" data-aos="fade-down" data-aos-delay="70">La campaña</a>
+              <a class="nav-link" href="#campana">La campaña</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#noche" data-aos="fade-down" data-aos-delay="90">La noche</a>
+              <a class="nav-link" href="#noche">La noche</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#donar" data-aos="fade-down" data-aos-delay="110">Cómo ayudar</a>
+              <a class="nav-link" href="#donar">Cómo ayudar</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="donaciones.html" data-aos="fade-down" data-aos-delay="130">Donaciones</a>
+              <a class="nav-link" href="donaciones.html">Donaciones</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="noticias.html" data-aos="fade-down" data-aos-delay="130">Noticias</a>
+              <a class="nav-link" href="noticias.html">Noticias</a>
             </li>
             <li class="nav-item d-none">
               <a
@@ -109,34 +105,32 @@
                 href="https://app.navidadsinvanidad.mariamadreneuquen.com.ar"
                 target="_blank"
                 rel="noopener"
-                data-aos="fade-down"
-                data-aos-delay="130"
               >
                 Fotos
                 <i class="fa-solid fa-arrow-up-right-from-square nav-link__external" aria-hidden="true"></i>
               </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#contacto" data-aos="fade-down" data-aos-delay="190">Contacto</a>
+              <a class="nav-link" href="#contacto">Contacto</a>
             </li>
           </ul>
         </div>
       </nav>
     </header>
 
-    <main id="contenido">
+    <main id="contenido" tabindex="-1">
       <section class="hero" aria-labelledby="titulo">
         <div class="hero__text">
-          <p class="hero__eyebrow" data-aos="fade-up">24 de diciembre · Frente a la Catedral de Neuquén</p>
-          <h1 id="titulo" data-aos="fade-up">Navidad<br />sin Vanidad</h1>
-          <p class="hero__lead" data-aos="fade-up" data-aos-delay="100">
+          <p class="hero__eyebrow">24 de diciembre · Frente a la Catedral de Neuquén</p>
+          <h1 id="titulo">Navidad<br />sin Vanidad</h1>
+          <p class="hero__lead">
             Una mesa abierta para quienes pasan la Nochebuena solos, en la calle o lejos de casa. Compartir antes que
             brillar.
           </p>
-          <div class="hero__actions" data-aos="fade-up" data-aos-delay="180">
+          <div class="hero__actions">
             <button class="btn-share" id="share-poster" type="button">
               <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
-              <span class="share-label" aria-live="polite">Compartir el cartel</span>
+              <span class="share-label" aria-live="polite">Compartir la campaña</span>
             </button>
             <a class="btn-quiet" href="#donar">
               Cómo ayudar
@@ -149,9 +143,7 @@
           <div
             id="heroCarousel"
             class="carousel slide hero-carousel"
-            data-bs-ride="carousel"
-            data-bs-interval="6000"
-            data-bs-pause="hover"
+            data-bs-touch="true"
             aria-label="Carteles de la campaña"
           >
             <div class="carousel-indicators">
@@ -242,14 +234,14 @@
         <div class="shell">
           <div class="row g-4 g-lg-5 align-items-start">
             <div class="col-md-6 col-lg-6">
-              <h2 id="campana-titulo" data-aos="fade-up">Compartir<br />antes que brillar.</h2>
+              <h2 id="campana-titulo">Compartir<br />antes que brillar.</h2>
             </div>
             <div class="col-md-6 col-lg-5 offset-lg-1 campaign__copy">
-              <p class="campaign__lead" data-aos="fade-up" data-aos-delay="100">
+              <p class="campaign__lead">
                 Navidad sin Vanidad reúne a la Diócesis de Neuquén, Argentina Humana, organizaciones sociales y la
                 Parroquia María Madre en una mesa abierta para que nadie pase la Nochebuena sin compañía.
               </p>
-              <p data-aos="fade-up" data-aos-delay="180">
+              <p>
                 La campaña ya lleva cinco ediciones. En 2026, la quinta vuelve a la Avenida Argentina: cena, duchas,
                 peluquería, ropa, juguetes y música para cientos de personas. Sin luces que deslumbren. Con presencia
                 que abraza.
@@ -257,7 +249,7 @@
             </div>
           </div>
 
-          <div class="facts" data-aos="fade-up">
+          <div class="facts">
             <div class="fact">
               <strong>5.ª</strong>
               <span>edición, 2026</span>
@@ -276,7 +268,7 @@
             </div>
           </div>
 
-          <blockquote class="quote" data-aos="fade-up">
+          <blockquote class="quote">
             <p>
               «Si invertís la N y la V, Navidad se convierte en Vanidad. Navidad no es lo que comemos, sino con quién
               nos encontramos».
@@ -290,10 +282,10 @@
         <div class="shell">
           <div class="row g-4 g-lg-5 align-items-end">
             <div class="col-lg-7">
-              <h2 id="noche-titulo" data-aos="fade-up">Una Navidad distinta,<br />frente a la Catedral.</h2>
+              <h2 id="noche-titulo">Una Navidad distinta,<br />frente a la Catedral.</h2>
             </div>
             <div class="col-lg-5">
-              <p class="section__lead" data-aos="fade-up" data-aos-delay="100">
+              <p class="section__lead">
                 El 24 de diciembre, desde la noche, la mesa se arma en la Avenida Argentina, frente a la Catedral María
                 Auxiliadora. La cena es gratuita y abierta: para quien vive en la calle, para quien está solo, para
                 quien no tiene familia cerca y para quien quiere una Navidad diferente.
@@ -301,7 +293,7 @@
             </div>
           </div>
 
-          <ul class="night-grid" data-aos="fade-up">
+          <ul class="night-grid">
             <li>
               <i class="fa-solid fa-utensils" aria-hidden="true"></i>
               <h3>Cena navideña</h3>
@@ -344,7 +336,7 @@
             </li>
           </ul>
 
-          <p class="callout" data-aos="fade-up">
+          <p class="callout">
             <strong>24 de diciembre, desde la noche.</strong>
             Avenida Argentina, frente a la Catedral María Auxiliadora, Neuquén capital.
           </p>
@@ -355,29 +347,45 @@
         <div class="shell">
           <div class="row g-4 g-lg-5">
             <div class="col-lg-5">
-              <h2 id="donar-titulo" data-aos="fade-up">¿Nos ayudás<br />a compartir?</h2>
-              <p class="help__lead" data-aos="fade-up" data-aos-delay="100">
+              <h2 id="donar-titulo">¿Nos ayudás<br />a compartir?</h2>
+              <p class="help__lead">
                 La campaña se sostiene con donaciones y con manos voluntarias. Todo lo que se recibe vuelve a la mesa.
               </p>
-              <p class="help__note" data-aos="fade-up" data-aos-delay="160">
+              <p class="help__note">
                 La convocatoria de voluntarios de 2025 superó los 200 inscriptos. Escribinos por redes o acercate a la
                 parroquia para sumarte a la próxima edición.
               </p>
             </div>
 
             <div class="col-lg-6 offset-lg-1">
-              <div class="donate-box" data-aos="fade-up" data-aos-delay="120">
+              <div class="donate-box">
                 <h3>Donación en dinero</h3>
                 <p>Transferí al alias:</p>
-                <p class="alias">navidadsinvanidad</p>
+                <div class="alias-row">
+                  <p class="alias">navidadsinvanidad</p>
+                  <button
+                    class="btn-quiet"
+                    type="button"
+                    data-copy="navidadsinvanidad"
+                    aria-label="Copiar alias navidadsinvanidad"
+                  >
+                    <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                    <span class="copy-label" aria-live="polite">Copiar alias</span>
+                  </button>
+                </div>
                 <p class="donate-box__meta">Titular: Marco Antonio Espinola · Naranja X</p>
                 <p class="donate-box__meta">
                   Enviá el comprobante por WhatsApp al
-                  <a href="https://wa.me/5492215669092">2215 66-9092</a>.
+                  <a
+                    class="nowrap"
+                    href="https://wa.me/5492215669092"
+                    aria-label="Enviar comprobante por WhatsApp al 2215 66-9092"
+                    >2215 66-9092</a
+                  >.
                 </p>
               </div>
 
-              <div class="donate-goods" data-aos="fade-up" data-aos-delay="180">
+              <div class="donate-goods">
                 <h3>Donaciones en especie</h3>
                 <p>Se reciben:</p>
                 <ul>
@@ -392,6 +400,11 @@
                   <strong>Punto de entrega:</strong> Parroquia Catedral María Auxiliadora, Av. Argentina 150, Neuquén.
                 </p>
                 <p><strong>Horarios:</strong> de 9 a 12 y de 17 a 19.</p>
+                <p class="help__more">
+                  <a href="donaciones.html"
+                    >Ver el estado de las donaciones <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+                  ></a>
+                </p>
               </div>
             </div>
           </div>
@@ -402,10 +415,10 @@
         <div class="shell">
           <div class="row g-4 g-lg-5 align-items-end">
             <div class="col-lg-6">
-              <h2 id="contacto-titulo" data-aos="fade-up">Estamos cerca.</h2>
+              <h2 id="contacto-titulo">Estamos cerca.</h2>
             </div>
             <div class="col-lg-6">
-              <p class="section__lead" data-aos="fade-up" data-aos-delay="100">
+              <p class="section__lead">
                 La Parroquia María Madre acompaña la campaña durante todo el año. Podés acercarte, escribirnos por redes
                 o sumarte a las actividades de la comunidad.
               </p>
@@ -413,11 +426,20 @@
           </div>
 
           <div class="contact-grid">
-            <div data-aos="fade-up">
+            <div>
               <h3>Dirección</h3>
               <p>Los Pensamientos y El Ceibo<br />Barrio Alta Barda, Neuquén</p>
+              <p>
+                <a
+                  class="text-link"
+                  href="https://www.google.com/maps/search/?api=1&query=Parroquia+Mar%C3%ADa+Madre+de+la+Iglesia%2C+Los+Pensamientos+y+El+Ceibo%2C+Neuqu%C3%A9n"
+                  target="_blank"
+                  rel="noopener"
+                  >Cómo llegar <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i
+                ></a>
+              </p>
             </div>
-            <div data-aos="fade-up" data-aos-delay="90">
+            <div>
               <h3>Horarios de misa</h3>
               <p>
                 Lunes a viernes: 20:00 y 21:00<br />
@@ -425,7 +447,7 @@
                 Domingos: 11:00 a 12:00
               </p>
             </div>
-            <div data-aos="fade-up" data-aos-delay="180">
+            <div>
               <h3>Redes</h3>
               <p>Seguí las novedades y las convocatorias de cada año.</p>
               <ul class="socials">
@@ -435,6 +457,11 @@
                     aria-label="Instagram de la Parroquia María Madre"
                   >
                     <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.facebook.com/ParroquiaMariaMadre" aria-label="Facebook de la Parroquia María Madre">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
                   </a>
                 </li>
               </ul>
@@ -456,6 +483,9 @@
             Nochebuena.
           </p>
           <div class="social-links">
+            <a href="https://www.facebook.com/ParroquiaMariaMadre" aria-label="Facebook de la Parroquia María Madre">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
             <a
               href="https://www.instagram.com/mariamadre.delaiglesia"
               aria-label="Instagram de la Parroquia María Madre"
@@ -475,14 +505,13 @@
           </p>
           <p class="footer-quote">
             <i class="fa-solid fa-cross" aria-hidden="true"></i>
-            "Ama a tu prójimo como a ti mismo" - Mateo 22:39
+            «Ama a tu prójimo como a ti mismo» — Mateo 22:39
           </p>
         </div>
       </div>
     </footer>
 
     <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="vendor/aos/aos.js"></script>
     <script src="assets/js/main.js"></script>
   </body>
 </html>

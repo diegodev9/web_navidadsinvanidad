@@ -50,9 +50,6 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon/apple-touch-icon.png" />
     <meta name="apple-mobile-web-app-title" content="navidadsinvanidad" />
     <link rel="manifest" href="/assets/images/favicon/site.webmanifest" />
-    <script>
-      document.documentElement.classList.add('js')
-    </script>
 
     <link
       rel="preload"
@@ -63,7 +60,6 @@
     />
     <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css" />
-    <link rel="stylesheet" href="vendor/aos/aos.css" />
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
   <body>
@@ -71,7 +67,7 @@
 
     <header class="site-nav">
       <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
-        <a class="navbar-brand" href="index.html" data-aos="fade-down">
+        <a class="navbar-brand" href="index.html">
           <img src="assets/images/navidadsinvanidad.png" width="512" height="630" alt="" class="brand-logo" />
           <span>Navidad sin Vanidad</span>
         </a>
@@ -89,21 +85,21 @@
         <div class="collapse navbar-collapse" id="menuPrincipal">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item">
-              <a class="nav-link" href="index.html#campana" data-aos="fade-down" data-aos-delay="70">La campaña</a>
+              <a class="nav-link" href="index.html#campana">La campaña</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="index.html#noche" data-aos="fade-down" data-aos-delay="90">La noche</a>
+              <a class="nav-link" href="index.html#noche">La noche</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="index.html#donar" data-aos="fade-down" data-aos-delay="110">Cómo ayudar</a>
+              <a class="nav-link" href="index.html#donar">Cómo ayudar</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="donaciones.html" aria-current="page" data-aos="fade-down" data-aos-delay="130"
+              <a class="nav-link" href="donaciones.html" aria-current="page"
                 >Donaciones</a
               >
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="noticias.html" data-aos="fade-down" data-aos-delay="130">Noticias</a>
+              <a class="nav-link" href="noticias.html">Noticias</a>
             </li>
             <li class="nav-item d-none">
               <a
@@ -111,32 +107,30 @@
                 href="https://app.navidadsinvanidad.mariamadreneuquen.com.ar"
                 target="_blank"
                 rel="noopener"
-                data-aos="fade-down"
-                data-aos-delay="130"
               >
                 Fotos
                 <i class="fa-solid fa-arrow-up-right-from-square nav-link__external" aria-hidden="true"></i>
               </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="index.html#contacto" data-aos="fade-down" data-aos-delay="270">Contacto</a>
+              <a class="nav-link" href="index.html#contacto">Contacto</a>
             </li>
           </ul>
         </div>
       </nav>
     </header>
 
-    <main id="contenido">
+    <main id="contenido" tabindex="-1">
       <section class="page-head" aria-labelledby="donaciones-titulo">
         <div class="shell">
-          <p class="hero__eyebrow" data-aos="fade-up">Campaña de Nochebuena</p>
-          <h1 id="donaciones-titulo" data-aos="fade-up">Donaciones</h1>
-          <p class="section__lead" data-aos="fade-up" data-aos-delay="100">
+          <p class="hero__eyebrow">Campaña de Nochebuena</p>
+          <h1 id="donaciones-titulo">Donaciones</h1>
+          <p class="section__lead">
             Así vamos. Lo que ya está confirmado y lo que todavía falta para la mesa frente a la Catedral. La planilla
             se actualiza de forma dinámica.
           </p>
 
-          <div class="donations-summary" data-aos="fade-up">
+          <div class="donations-summary">
             <div class="donation-stat">
               <strong id="stat-done">—</strong>
               <span>completadas</span>
@@ -170,6 +164,17 @@
             Datos en vivo desde Google Sheets · Actualizado el
             <span id="donations-updated"></span>
           </p>
+          <noscript>
+            <p class="donations-status donations-status--error">
+              Activá JavaScript para ver la planilla actualizada o
+              <a
+                href="https://docs.google.com/spreadsheets/d/1_mMjBDllzzbQeXQ6PiGye9XFKdCfLH6-LWhLJWiEE6U/edit?gid=1578759325"
+                target="_blank"
+                rel="noopener"
+                >abrí la planilla en Google Sheets</a
+              >.
+            </p>
+          </noscript>
         </div>
       </section>
 
@@ -190,6 +195,9 @@
             Nochebuena.
           </p>
           <div class="social-links">
+            <a href="https://www.facebook.com/ParroquiaMariaMadre" aria-label="Facebook de la Parroquia María Madre">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
             <a
               href="https://www.instagram.com/mariamadre.delaiglesia"
               aria-label="Instagram de la Parroquia María Madre"
@@ -209,14 +217,13 @@
           </p>
           <p class="footer-quote">
             <i class="fa-solid fa-cross" aria-hidden="true"></i>
-            "Ama a tu prójimo como a ti mismo" - Mateo 22:39
+            «Ama a tu prójimo como a ti mismo» — Mateo 22:39
           </p>
         </div>
       </div>
     </footer>
 
     <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="vendor/aos/aos.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/donations.js"></script>
   </body>

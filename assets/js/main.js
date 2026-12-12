@@ -17,19 +17,18 @@
     }, 2600);
   }
 
-  function copyUrl() {
-    var url = window.location.href;
-
+  function copyText(text, done) {
     if (navigator.clipboard && window.isSecureContext) {
-      return navigator.clipboard.writeText(url).then(function () {
-        flash('Enlace copiado');
+      navigator.clipboard.writeText(text).then(function () {
+        done(true);
       }, function () {
-        flash('Copia el enlace del navegador');
+        done(false);
       });
+      return;
     }
 
     var field = document.createElement('textarea');
-    field.value = url;
+    field.value = text;
     field.setAttribute('readonly', '');
     field.style.position = 'fixed';
     field.style.opacity = '0';
@@ -43,7 +42,7 @@
       copied = false;
     }
     document.body.removeChild(field);
-    flash(copied ? 'Enlace copiado' : 'Copia el enlace del navegador');
+    done(copied);
   }
 
   if (shareButton) {
@@ -57,33 +56,82 @@
       if (navigator.share) {
         navigator.share(data).catch(function (error) {
           if (error.name !== 'AbortError') {
-            copyUrl();
+            copyText(window.location.href, function (copied) {
+              flash(copied ? 'Enlace copiado' : 'Copia el enlace del navegador');
+            });
           }
         });
         return;
       }
 
-      copyUrl();
+      copyText(window.location.href, function (copied) {
+        flash(copied ? 'Enlace copiado' : 'Copia el enlace del navegador');
+      });
     });
   }
 
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var heroCarousel = document.getElementById('heroCarousel');
-  if (heroCarousel && reduceMotion.matches) {
-    heroCarousel.removeAttribute('data-bs-ride');
-  }
-  if (window.AOS && !reduceMotion.matches) {
-    AOS.init({
-      duration: 700,
-      easing: 'ease-out-cubic',
-      once: true,
-      offset: 70
-    });
-    if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(function () {
-        AOS.refresh();
+  document.querySelectorAll('[data-copy]').forEach(function (button) {
+    var label = button.querySelector('.copy-label');
+    var icon = button.querySelector('i');
+    var originalText = label ? label.textContent : '';
+    var originalIcon = icon ? icon.className : '';
+    var timer;
+
+    button.addEventListener('click', function () {
+      copyText(button.getAttribute('data-copy'), function (copied) {
+        if (!label) {
+          return;
+        }
+        label.textContent = copied ? 'Alias copiado' : 'Copiá el alias';
+        button.classList.toggle('is-copied', copied);
+        if (icon) {
+          icon.className = copied ? 'fa-solid fa-check' : originalIcon;
+        }
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          label.textContent = originalText;
+          button.classList.remove('is-copied');
+          if (icon) {
+            icon.className = originalIcon;
+          }
+        }, 2400);
       });
+    });
+  });
+
+  var navCollapse = document.getElementById('menuPrincipal');
+  var navToggler = document.querySelector('.site-nav .navbar-toggler');
+
+  if (navCollapse && navToggler) {
+    var togglerIcon = navToggler.querySelector('i');
+
+    function setNavState(open) {
+      navToggler.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      if (togglerIcon) {
+        togglerIcon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+      }
     }
+
+    function closeNav() {
+      if (navCollapse.classList.contains('show') && window.bootstrap) {
+        window.bootstrap.Collapse.getOrCreateInstance(navCollapse).hide();
+      }
+    }
+
+    navCollapse.addEventListener('show.bs.collapse', function () {
+      setNavState(true);
+    });
+    navCollapse.addEventListener('hide.bs.collapse', function () {
+      setNavState(false);
+    });
+    navCollapse.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', closeNav);
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        closeNav();
+      }
+    });
   }
 
   var year = document.getElementById('year');
